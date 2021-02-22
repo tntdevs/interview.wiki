@@ -1,0 +1,5 @@
+* [Home](https://github.com/tntdevs/interview/wiki/TNT-Interview-Survey)
+  * [General Exercises](https://github.com/tntdevs/interview/wiki/General-Exercises)
+  * [Exercise 1](https://github.com/tntdevs/interview/wiki/Exercise-1)
+  * [Exercise 2](https://github.com/tntdevs/interview/wiki/Exercise-2)
+  * [Exercise 3](https://github.com/tntdevs/interview/wiki/Exercise-3)
