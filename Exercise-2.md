@@ -8,8 +8,6 @@
 
 4. Create a self-invoking function that calculates the sum of all products listed on the `Power, Batteries & Adapters` section and triggers an alert with the result.
 
-_Ps: On this exercise, you don't need to worry about the mobile and tablet viewports._
-
 ***
 
 <figure>
