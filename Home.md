@@ -2,7 +2,7 @@
 
 Congratulations on coming this far, now it's time for a technical evaluation.
 
-Through this assessment, we will be evaluating your ability to manipulate the DOM and some basic knowledge about web development. The exercises shall be delivered through a GitHub repository.
+Through this assessment, we will be evaluating your ability to manipulate the DOM and some basic knowledge about web development.
 
 * [General Exercises](https://github.com/tntdevs/interview/wiki/General-Exercises)
 
@@ -13,4 +13,9 @@ The DOM manipulation assessment consists of three exercises and for each of them
 * [Exercise 3](https://github.com/tntdevs/interview/wiki/Exercise-3)
 
 ### Important
-You should deliver one file per exercise. Two of them must be written in Vanilla JS while the other you'll need to use the jQuery library. It's up to you, choose which one you will delivery with jQuery.
+
+* The exercises shall be delivered through a GitHub repository (_do not create a Pull Request_);
+
+* You should deliver each exercise into different files;
+
+* Two of them must be written in Vanilla JS while the other you'll need to use the jQuery library. Which one? It's up to you :)
