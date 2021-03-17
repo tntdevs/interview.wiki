@@ -16,6 +16,8 @@ _Two of them must be written in Vanilla JS while the other you'll need to use th
 
 ## Important Instructions
 
+* The answers for the _General Exercises_ should be delivered on a single _text/markdown_ file.
+
 * All the code that you'll write should be runnable into the browser's console, in other words, everything must be done with JavaScript.
 
 * The exercises shall be delivered through a GitHub repository (_do not create a Pull Request_);
