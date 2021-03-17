@@ -8,11 +8,11 @@ Through this assessment, we will be evaluating your ability to manipulate the DO
 
 The DOM manipulation assessment consists of three exercises and for each of them, we will provide a URL that will serve as the basis for you to perform code manipulations.
 
+_Two of them must be written in Vanilla JS while the other you'll need to use the jQuery library. Which one? It's up to you :)_
+
 * [Exercise 1](https://github.com/tntdevs/interview/wiki/Exercise-1)
 * [Exercise 2](https://github.com/tntdevs/interview/wiki/Exercise-2)
 * [Exercise 3](https://github.com/tntdevs/interview/wiki/Exercise-3)
-
-_Two of them must be written in Vanilla JS while the other you'll need to use the jQuery library. Which one? It's up to you :)_
 
 ## Important Instructions
 
