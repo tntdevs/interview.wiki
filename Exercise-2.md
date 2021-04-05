@@ -1,9 +1,11 @@
 [Exercise URL](https://www.dell.com/en-us/shop/accessories)
 
-1. When the user clicks on a category link that:
-    - is positioned in the **_left_**, change all the sections' hero image background-colour to `purple`;
-    - is positioned in the **_centre_**, change all the sections' hero image background-colour to `green`;
-    - is positioned in the **_right_**, change all the sections' hero image background-colour to `orange`.
+1. When the user clicks on a category link
+    1. You must prevent the page to go to the link's page;
+    2. You must change all the sections' hero image background-color given the link horizontal position:
+        - if positioned in the **_left_**, change the background-color to `purple`;
+        - if positioned in the **_center_**, change the background-color to `green`;
+        - if positioned in the **_right_**, change the background-color to `orange`.
 
 2. Change all the images from the `Networking` products for the `Cameras, Photo & Video` ones;
 
