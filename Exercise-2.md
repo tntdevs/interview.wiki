@@ -1,7 +1,7 @@
 [Exercise URL](https://www.dell.com/en-us/shop/accessories)
 
 1. When the user clicks on a category link
-    1. You must prevent the page to go to the link's page;
+    1. You must prevent the page to change its location;
     2. You must change all the sections' hero image background-color given the link horizontal position:
         - if positioned in the **_left_**, change the background-color to `purple`;
         - if positioned in the **_center_**, change the background-color to `green`;
