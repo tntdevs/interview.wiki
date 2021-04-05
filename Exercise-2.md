@@ -1,12 +1,17 @@
 [Exercise URL](https://www.dell.com/en-us/shop/accessories)
 
-1. Make the slider's autoplay feature stops;
+1. When the user clicks on a category link that:
+    - is positioned in the **_left_**, change all the sections' hero image background-colour to `purple`;
+    - is positioned in the **_centre_**, change all the sections' hero image background-colour to `green`;
+    - is positioned in the **_right_**, change all the sections' hero image background-colour to `orange`.
 
-2. When the user clicks on the first tab of the slider, change all the sections' hero image background-colour to `purple` and to `green` when the second tab is clicked;
+2. Change all the images from the `Networking` products for the `Cameras, Photo & Video` ones;
 
-3. Change all the images from the `Networking` products for the `Cameras, Photo & Video` ones;
+3. Create a self-invoking function that calculates the sum of all products listed on the `Power, Batteries & Adapters` section and triggers an alert with the result.
 
-4. Create a self-invoking function that calculates the sum of all products listed on the `Power, Batteries & Adapters` section and triggers an alert with the result.
+### Bonus
+
+4. Make the slider's autoplay feature stops (only if it has at least 2 slides)
 
 ***
 
