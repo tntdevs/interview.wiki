@@ -16,8 +16,8 @@
 ***
 
 <figure>
-    <img src="https://github.com/tntdevs/interview-survey/blob/master/img/exercise-03-0.JPG">
-    <p><em>Slider and its tabs</em></p>
+    <img src="https://github.com/tntdevs/interview-survey/blob/master/img/exercise-02-categories.jpg">
+    <p><em>Categories' links</em></p>
 </figure>
 
 ***
