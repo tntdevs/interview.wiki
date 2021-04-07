@@ -1,6 +1,6 @@
 [Exercise URL](https://www.dell.com/en-us/shop/accessories)
 
-1. When the user clicks in one of the category links below
+1. When the user clicks in one of the categories links below
 
     ![Categories' links](https://github.com/tntdevs/interview-survey/blob/master/img/exercise-02-categories.jpg)
 
