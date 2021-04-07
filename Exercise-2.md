@@ -1,6 +1,9 @@
 [Exercise URL](https://www.dell.com/en-us/shop/accessories)
 
-1. When the user clicks on a category link
+1. When the user clicks in one of the category links below
+
+    ![Categories' links](https://github.com/tntdevs/interview-survey/blob/master/img/exercise-02-categories.jpg)
+
     1. You must prevent the page to change its location;
     2. You must change all the sections' hero image background-color given the link horizontal position:
         - if positioned in the **_left_**, change the background-color to `purple`;
@@ -14,13 +17,6 @@
 ### Bonus
 
 4. Make the slider's autoplay feature stops (only if it has at least 2 slides)
-
-***
-
-<figure>
-    <img src="https://github.com/tntdevs/interview-survey/blob/master/img/exercise-02-categories.jpg">
-    <p><em>Categories' links</em></p>
-</figure>
 
 ***
 
