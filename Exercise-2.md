@@ -28,10 +28,3 @@
     <img src="https://github.com/tntdevs/interview-survey/blob/master/img/exercise-03-1.JPG">
     <p><em>Section's hero image in purple + Networking section with Cameras, Photo & Video images</em></p>
 </figure>
-
-***
-
-<figure>
-    <img src="https://github.com/tntdevs/interview-survey/blob/master/img/exercise-03-2.JPG">
-    <p><em>Section's hero image in green + prices that you need to sum</em></p>
-</figure>
