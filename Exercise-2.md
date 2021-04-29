@@ -6,9 +6,9 @@
 
     1. You must prevent the page from redirecting;
     2. You must change all the category section images background-color based on the link horizontal position:
-        - if clicked category link is positioned in the **_left_**, change the hero image background-color to `purple`;
-        - if clicked category link is positioned in the **_center_**, change the hero image background-color to `green`;
-        - if clicked category link is positioned in the **_right_**, change the hero image background-color to `orange`.
+        - if clicked category link is positioned in the **_left_**, change the category section image background-color to `purple`;
+        - if clicked category link is positioned in the **_center_**, change the category section image background-color to `green`;
+        - if clicked category link is positioned in the **_right_**, change the category section image background-color to `orange`.
 
 <figure>
     <strong>Final result example:</strong>
