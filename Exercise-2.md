@@ -1,6 +1,6 @@
 [Exercise URL](https://www.dell.com/en-us/shop/accessories)
 
-1. When the user clicks on the category quick links from the menu below (for example: Monitors, Docking Stations, Tablets):
+1. When the user clicks on the category quick links from the menu below (for example: Monitors, Docking Stations, Tablets, etc):
 
     ![Categories' links](https://github.com/tntdevs/interview-survey/blob/master/img/exercise-02-categories.jpg)
 
