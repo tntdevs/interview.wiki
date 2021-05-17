@@ -1,5 +1,4 @@
 * [Instructions](https://github.com/tntdevs/interview/wiki)
-  * [General Exercises](https://github.com/tntdevs/interview/wiki/General-Exercises)
   * [01. Exercise](https://github.com/tntdevs/interview/wiki/01.-Exercise)
   * [02. Exercise](https://github.com/tntdevs/interview/wiki/02.-Exercise)
   * [03. Exercise](https://github.com/tntdevs/interview/wiki/03.-Exercise)
