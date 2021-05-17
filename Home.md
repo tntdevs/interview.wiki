@@ -6,11 +6,16 @@ Through this assessment, we will be evaluating your ability to manipulate the DO
 
 The assessment consists of ten exercises and for each of them, we will provide a URL that will serve as the basis for you to perform code manipulations.
 
-* [Exercise 1](https://github.com/tntdevs/phase1-interview/wiki/Exercise-1)
-* [Exercise 2](https://github.com/tntdevs/phase1-interview/wiki/Exercise-2)
-* [Exercise 3](https://github.com/tntdevs/phase1-interview/wiki/Exercise-3)
-* [Exercise 4](https://github.com/tntdevs/phase1-interview/wiki/Exercise-4)
-* [Exercise 5](https://github.com/tntdevs/phase1-interview/wiki/Exercise-5)
+  * [01. Exercise](https://github.com/tntdevs/interview/wiki/01.-Exercise)
+  * [02. Exercise](https://github.com/tntdevs/interview/wiki/02.-Exercise)
+  * [03. Exercise](https://github.com/tntdevs/interview/wiki/03.-Exercise)
+  * [04. Exercise](https://github.com/tntdevs/interview/wiki/04.-Exercise)
+  * [05. Exercise](https://github.com/tntdevs/interview/wiki/05.-Exercise)
+  * [06. Exercise](https://github.com/tntdevs/interview/wiki/06.-Exercise)
+  * [07. Exercise](https://github.com/tntdevs/interview/wiki/07.-Exercise)
+  * [08. Exercise](https://github.com/tntdevs/interview/wiki/08.-Exercise)
+  * [09. Exercise](https://github.com/tntdevs/interview/wiki/09.-Exercise)
+  * [10. Exercise](https://github.com/tntdevs/interview/wiki/10.-Exercise)
 
 ## Important Instructions
 
