@@ -6,7 +6,7 @@ We'll be evaluating your knowledge and abilities related to _HTML_, _CSS_, _Java
 
 It consists of ten exercises of different levels and technologies. You can find the instructions for each of them in the links listed aside.
 
-Also, we would like you to assess your knowledge level in a scale from 1-5 for the following items, where 1 = none and 5 = expert:
+Also, we would like you to assess your knowledge level on a scale from 1-5 for the following items _(where **1** = `none` and **5** = `expert`)_:
 
 * Vanilla JS
 * jQuery
