@@ -1,13 +1,7 @@
-[Exercise URL](https://www.dell.com/support/home/us/en/04)
+[Source URL](https://www.delltechnologies.com/pt-br/solutions/data-analytics/index.htm)
 
-1. Transform the icons' row into 2 rows and make it occupy only the left half of the page container;
+Using jQuery, please change the background image of the hero section below to [this one](https://placekitten.com/1280/425).
 
-2. Move the **_"TechDirect"_** and **_"MyService360"_** boxes to the remaining right half of the container;
+**Should also work with mobile view.**
 
-3. Delete the _"Dell EMC Support Technologies"_ section (where those boxes were initially).
-
-***
-
-_Here is how it should look like after manipulations:_
-
-![Exercise 1 result](https://github.com/tntdevs/interview-survey/raw/master/img/ex-1.jpg)
+![Exercise 1 picture](https://github.com/tntdevs/phase1-interview/blob/main/ex1.jpg)
