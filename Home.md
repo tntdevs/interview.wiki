@@ -25,4 +25,4 @@ The assessment consists of ten exercises and for each of them, we will provide a
 
 * You should deliver each exercise into different files;
 
-* Send the files with the JS/HTML/CSS code changes you would do on the page.
+* On each file, you'll code the JS/HTML/CSS changes you would do on the page.
