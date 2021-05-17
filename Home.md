@@ -13,7 +13,7 @@ And last but not least, we would like you to assess your knowledge level on the 
 * HTML/HTML5
 * CSS/CSS3
 * Ajax
-* AngularJS
+* Angular
 * Bootstrap
 
 _Please, send it together with the exercises' answers in a separated _markdown_ file._
