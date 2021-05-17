@@ -2,9 +2,9 @@
 
 Congratulations on coming this far, now it's time for a technical evaluation.
 
-We'll be evaluating your knowledge and abilities related to HTML, CSS, JavaScript, DOM manipulation, and jQuery through the following assessment.
+We'll be evaluating your knowledge and abilities related to _HTML_, _CSS_, _JavaScript_, _DOM manipulation_ and _jQuery_ through the following assessment.
 
-It consists of ten exercises of different levels and technologies. You'll find the instructions for each of them in the links listed aside.
+It consists of ten exercises of different levels and technologies. You can find the instructions for each of them in the links listed aside.
 
 And last but not least, we would like you to assess your knowledge level on the following items - where 1 = none and 5 = expert:
 
