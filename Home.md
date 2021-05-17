@@ -21,9 +21,8 @@ _Please, send it together with the exercises' answers in a separated _markdown_ 
 ## Important Instructions
 
 * The answers for the exercises `01`, `02` and `03` should be delivered each as a _markdown_ file.
-
-* The exercises shall be delivered through a GitHub repository (_do not create a Pull Request_);
-
+* On each file, you'll code the `JS/HTML/CSS` changes you would do on the page;
 * You should deliver each exercise into different files;
+* The exercises shall be delivered through a GitHub repository (_do not create a Pull Request_).
 
-* On each file, you'll code the `JS/HTML/CSS` changes you would do on the page.
+
