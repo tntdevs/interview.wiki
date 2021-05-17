@@ -19,7 +19,7 @@ The assessment consists of ten exercises and for each of them, we will provide a
 
 ## Important Instructions
 
-* The answers for the exercises ``01`, `02` and `03` should be delivered each as a _text/markdown_ file.
+* The answers for the exercises `01`, `02` and `03` should be delivered each as a _text/markdown_ file.
 
 * The exercises shall be delivered through a GitHub repository (_do not create a Pull Request_);
 
